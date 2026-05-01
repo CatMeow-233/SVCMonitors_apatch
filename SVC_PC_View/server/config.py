@@ -1,0 +1,5 @@
+DEFAULT_BRIDGE_HOST = "127.0.0.1"
+DEFAULT_BRIDGE_PORT = 9527
+DEFAULT_WEB_PORT = 5001
+LAST_SEQ_PATH = "/tmp/svcmon_last_seq.txt"
+SYMBOL_DIR = "/tmp/svcmon_symbols"

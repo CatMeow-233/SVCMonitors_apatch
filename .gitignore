@@ -1,0 +1,40 @@
+# macOS / Windows
+**/.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Claude / local agent config
+.claude/
+
+# 构建临时目录
+.build_tools/
+.gradle/
+
+# KPM 构建产物
+kpm/*.kpm
+kpm/*.o
+
+# Android
+android/.gradle/
+android/**/build/
+android/local.properties
+android/**/local.properties
+
+# Python
+**/__pycache__/
+*.pyc
+*.pyo
+
+# 私用分析记录与导出产物
+artifacts/exports/
+conclusion.md
+subtasks/
+
+# 日志/调试/截图（根目录临时产物）
+*.log
+QQ*.png
+QQ*.jpg
